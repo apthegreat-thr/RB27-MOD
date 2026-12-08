@@ -39789,7 +39789,7 @@ function _tK(_bi, _ci, _ii) {
 				{
 					_1j(_xK, _bi, yyfplus('loading save data: ', _Ri(_uK)));
 					_yK(_uK);
-					_xK._zK = _AK('savegame', 'start_year', 2021);
+					_xK._zK = _AK('savegame', 'start_year', (2027));
 					_xK._BK = _AK('savegame', 'year_stagger', _dq(12));
 					_xK._Lo = _AK('savegame', 'last_week_regular', 17);
 					_xK._kq = _AK('savegame', 'first_week_playoffs', 18);
@@ -78937,7 +78937,7 @@ function _X5(_bi, _ci) {
 						var _sH = _zi(_xH1._jK, _vi);
 						if (
 							yyGetBool(yyfequal(_Ai(_sH, 'winner'), 'New England')) &&
-							yyGetBool(yyflessequal(_Hi(_Ai(_sH, 'year')), 2026)) &&
+							yyGetBool(yyflessequal(_Hi(_Ai(_sH, 'year')), 2027)) &&
 							yyGetBool(yyfequal(_Ai(_sH, 'human'), 0))
 						) {
 							(g_yyPrePostObject__ = _uH1),
